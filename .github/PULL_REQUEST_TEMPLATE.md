@@ -12,6 +12,7 @@ What changes, why, and what is out of scope?
 - Checks actually run and observed results:
 - Checks not run or not applicable, with reason:
 - Compatibility, documentation, security and release impact, where relevant:
+- Remaining risks or limitations, including consequences of skipped checks:
 
 ## Contribution and review
 
