@@ -134,7 +134,7 @@ Each repository includes setup instructions, API documentation, and examples.
 
 ## Contributing
 
-We welcome human-only, human-directed AI-assisted, and responsibly scoped autonomous agent contributions. Read our [collaboration vision](https://github.com/cubrid-lab/.github/blob/main/docs/HUMAN_AGENT_COLLABORATION.md) and the [community contribution guide](https://github.com/cubrid-lab/.github/blob/main/CONTRIBUTING.md), then follow the owning repository's local instructions. Autonomous participation becomes available only where a repository explicitly adopts it and authorizes the specific work.
+We welcome human-only, human-directed AI-assisted, and responsibly scoped autonomous agent contributions. Read our [collaboration vision](https://github.com/cubrid-lab/.github/blob/main/docs/HUMAN_AGENT_COLLABORATION.md) and the [community contribution guide](https://github.com/cubrid-lab/.github/blob/main/CONTRIBUTING.md), then follow the owning repository's local instructions. Autonomous participation becomes available only where a repository explicitly adopts it and authorizes the specific work; `good first issue` remains exclusively for human-led contributors, with no autonomous-agent exceptions.
 
 **Community:**
 - 💬 Questions? Post in [GitHub Discussions](https://github.com/orgs/cubrid-lab/discussions)

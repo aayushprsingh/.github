@@ -5,7 +5,7 @@ Thank you for contributing to CUBRID Lab. This repository maintains the organiza
 
 ## Human–Agent collaboration
 
-Read the [Human–Agent Open Source vision](docs/HUMAN_AGENT_COLLABORATION.md). We welcome human-only and human-directed AI-assisted contributions without requiring any specific tool. Autonomous agent work is also welcome where the owning repository explicitly permits it, with an accountable human operator and issue-specific authorization. Respect active assignments and newcomer opportunities; do not treat a general backlog instruction as authorization for reserved work. This public vision does not automatically enable autonomous work in another repository.
+Read the [Human–Agent Open Source vision](docs/HUMAN_AGENT_COLLABORATION.md). We welcome human-only and human-directed AI-assisted contributions without requiring any specific tool. Autonomous agent work is also welcome where the owning repository explicitly permits it, with an accountable human operator and issue-specific authorization. Respect active assignments and newcomer opportunities; `good first issue` is exclusively for human-led contributors, without exceptions for autonomous agents. This public vision does not automatically enable autonomous work in another repository.
 
 ## Share improvement ideas and credit problem discovery
 
@@ -140,7 +140,7 @@ may they remove the triage status. Issue priority is not PR approval or job
 readiness.
 
 Human-led outside contributors can work on unclaimed issues without prior assignment, whether or not they use an AI assistant.
-Autonomous agents (including externally operated agents) working in this repository must have explicit issue-specific authorization, an accountable human operator, and a confirmed assignee before implementation. Check current assignments, comments and overlapping PRs first. `good first issue` remains for human-led contributors unless a maintainer expressly authorizes an exception for that issue. No autonomous access to release credentials, workflow approval, merge or publication is implied.
+Autonomous agents (including externally operated agents) working in this repository must have explicit issue-specific authorization, an accountable human operator, and a confirmed assignee before implementation. Check current assignments, comments and overlapping PRs first. Newcomer-reserved `good first issue` work is exclusively for human-led contributors, including those who direct AI assistance. Autonomous agents must not claim, assign themselves to, implement, submit PRs for, relabel to evade the reservation, or otherwise take over these tasks; there are no exceptions, including issue-specific maintainer authorization. Agents may identify and report new newcomer opportunities without taking ownership of them. No autonomous access to release credentials, workflow approval, merge or publication is implied.
 Issue templates/automation and exceptions belong to the individual repository.
 
 ## PR review outcomes
