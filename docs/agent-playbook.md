@@ -5,6 +5,7 @@
 - `CONTRIBUTING.md` for contribution flow and commit conventions.
 - `SECURITY.md` and `SUPPORT.md` for escalation paths.
 - `profile/README.md` for org profile content.
+- [Human–Agent Open Source vision](HUMAN_AGENT_COLLABORATION.md) for public collaboration principles, not inherited engineering policy.
 
 ## Repository Map
 - `profile/` contains the public organization profile.

@@ -1,25 +1,23 @@
 ## Summary
 
-Brief description of what this PR changes and why.
+What changes, why, and what is out of scope?
 
-## Type of Change
+## Related issues
 
-- [ ] Bug fix
-- [ ] New feature
-- [ ] Breaking change
-- [ ] Documentation
-- [ ] Refactor / chore
+<!-- Link the owning repository's issue. Use a closing keyword only when the PR completes it. -->
 
-## Issues Closed
+## Validation
 
-<!-- Put closing keywords HERE, not in commit messages. -->
-<!-- GitHub squash-merge uses the PR body, not individual commits. -->
+<!-- Follow the target repository's actual CONTRIBUTING.md, AGENTS.md, toolchain and CI. -->
+- Checks actually run and observed results:
+- Checks not run or not applicable, with reason:
+- Compatibility, documentation, security and release impact, where relevant:
 
-Closes #N
+## Contribution and review
 
-## Checklist
+<!-- Human-only and AI-assisted contributions have the same quality criteria. -->
+- Material AI/agent involvement (if applicable; role and scope, not mandatory model attribution):
+- Verification performed by the accountable contributor/operator:
+- Independent review or additional validation needed under the target repository's rules:
 
-- [ ] Tests pass (`pytest -m "not integration"`)
-- [ ] Lint passes (`ruff check . && ruff format --check .`)
-- [ ] Type check passes (`mypy <package>/`)
-- [ ] CHANGELOG.md updated (if user-facing change)
+Do not claim a check, live database test, review or approval that did not happen. Follow the owning repository's current requirements.

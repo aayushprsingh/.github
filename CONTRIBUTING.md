@@ -3,6 +3,10 @@
 Thank you for contributing to CUBRID Lab. This repository maintains the organization's GitHub community defaults and public profile. GitHub can use supported community files as fallbacks where a project has no local version, but **engineering policies and agent instructions here are not inherited**. Always use the target project's own contribution, test and release requirements.
 
 
+## Human–Agent collaboration
+
+Read the [Human–Agent Open Source vision](docs/HUMAN_AGENT_COLLABORATION.md). We welcome human-only and human-directed AI-assisted contributions without requiring any specific tool. Autonomous agent work is also welcome where the owning repository explicitly permits it, with an accountable human operator and issue-specific authorization. Respect active assignments and newcomer opportunities; do not treat a general backlog instruction as authorization for reserved work. This public vision does not automatically enable autonomous work in another repository.
+
 ## Share improvement ideas and credit problem discovery
 
 We welcome observations from people **using** CUBRID Lab projects, not only PRs
@@ -135,9 +139,8 @@ open backlog. The exact labels are `priority: critical/high/medium/low` and
 may they remove the triage status. Issue priority is not PR approval or job
 readiness.
 
-Outside contributors can work on unclaimed issues without prior assignment.
-Maintainer-operated autonomous agents must have authorization and a confirmed
-assignee before implementing internal tasks; check existing PRs before starting.
+Human-led outside contributors can work on unclaimed issues without prior assignment, whether or not they use an AI assistant.
+Autonomous agents (including externally operated agents) working in this repository must have explicit issue-specific authorization, an accountable human operator, and a confirmed assignee before implementation. Check current assignments, comments and overlapping PRs first. `good first issue` remains for human-led contributors unless a maintainer expressly authorizes an exception for that issue. No autonomous access to release credentials, workflow approval, merge or publication is implied.
 Issue templates/automation and exceptions belong to the individual repository.
 
 ## PR review outcomes
@@ -191,9 +194,7 @@ to the organization [PR review standard](docs/PR_REVIEW_STANDARD.md). Do not
 assume its required checks, branch rules, merge method or publication controls
 match this repository's settings.
 
-Tool attribution is optional and should be factual; add a coauthor trailer only
-for a real contributor and only when permitted by the target project. Do not
-insert named agent credits or boilerplate trailers in every commit.
+For this repository, disclose material autonomous or AI-generated implementation in the PR and describe the scope of verification that actually occurred. Specific tool/model attribution is optional unless needed to reproduce evidence; routine editor assistance need not be declared. Add a coauthor trailer only for a real contributor and only when permitted by the target project. Do not insert named agent credits or boilerplate trailers in every commit, or invent human contributions or approvals.
 
 ## License
 
