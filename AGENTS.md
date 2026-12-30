@@ -25,6 +25,7 @@ This repository owns CUBRID Lab's GitHub community-health defaults, organization
 - `SECURITY.md`
 - `SUPPORT.md`
 - `docs/agent-playbook.md`
+- `docs/HUMAN_AGENT_COLLABORATION.md` (public community principles; local rules apply)
 
 ## Issue, PR, and commit writing
 
@@ -86,10 +87,7 @@ rules, using their own `AGENTS.md`, `CONTRIBUTING.md` and GitHub settings.
   Read back saved GitHub labels before clearing the triage status. Do not
   automate severity guesses or clear triage based on labels alone.
 - **Ownership:** outside human contributors can report or improve unclaimed
-  work without preapproval or mandatory self-assignment. Maintainer-operated
-  autonomous agents need explicit authorization and a verified GitHub assignee
-  before implementing internally assigned work; coordinate with the owner
-  of any overlapping PR.
+  work without preapproval or mandatory self-assignment, including when they direct AI assistance. Autonomous agents, whether internally or externally operated, need issue-specific authorization, an accountable human operator and a verified GitHub assignee before implementation in this repository; coordinate with the owner of any overlapping PR. Do not consume newcomer-reserved work without explicit authorization for that issue. Do not infer authorization from prospective labels or this organization vision.
 - **Implementation:** use the smallest change meeting checked acceptance
   criteria. Do not introduce speculative abstractions, mandatory AI review
   stages, extra CI gates or generic infrastructure for a documentation fix.

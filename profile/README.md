@@ -17,6 +17,10 @@
 
 *A comprehensive ecosystem of drivers, ORMs, and tools for building applications with CUBRID.*
 
+**Built by Humans and AI Agents, for Everyone.**
+
+[Our Human–Agent Open Source vision](https://github.com/cubrid-lab/.github/blob/main/docs/HUMAN_AGENT_COLLABORATION.md)
+
 </div>
 
 ## Start here
@@ -35,6 +39,8 @@
 ## 한국어 소개
 
 CUBRID Lab은 CUBRID 데이터베이스를 위한 현대적이고 생산성 높은 도구들을 개발하고 유지보수하는 조직입니다. Python, TypeScript, Go, Rust 등 다양한 언어로 드라이버, ORM, 예제 코드를 제공하여 개발자들이 CUBRID를 쉽고 효율적으로 사용할 수 있도록 합니다.
+
+사람과 AI Agent가 함께 만들고, 모두가 사용하는 오픈소스를 지향합니다. AI 사용은 필수가 아니며, 기여 방식과 관계없이 동일한 품질과 책임을 중요하게 여깁니다.
 
 > **독립성 안내**  
 > CUBRID Lab은 CUBRID 데이터베이스를 위한 현대적인 개발자 도구를 만드는 독립적인 커뮤니티 주도 오픈소스 이니셔티브입니다. CUBRID Corporation 및 공식 CUBRID 프로젝트와 제휴, 후원 또는 보증 관계가 없으며, 공식 CUBRID 프로젝트가 아닙니다. CUBRID 명칭은 CUBRID 데이터베이스와의 호환성을 설명하기 위해 사용됩니다.
@@ -128,7 +134,7 @@ Each repository includes setup instructions, API documentation, and examples.
 
 ## Contributing
 
-We welcome contributions! Please see [CONTRIBUTING.md](https://github.com/cubrid-lab/.github/blob/main/CONTRIBUTING.md) for guidelines.
+We welcome human-only, human-directed AI-assisted, and responsibly scoped autonomous agent contributions. Read our [collaboration vision](https://github.com/cubrid-lab/.github/blob/main/docs/HUMAN_AGENT_COLLABORATION.md) and the [community contribution guide](https://github.com/cubrid-lab/.github/blob/main/CONTRIBUTING.md), then follow the owning repository's local instructions. Autonomous participation becomes available only where a repository explicitly adopts it and authorizes the specific work.
 
 **Community:**
 - 💬 Questions? Post in [GitHub Discussions](https://github.com/orgs/cubrid-lab/discussions)

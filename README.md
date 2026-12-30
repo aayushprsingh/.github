@@ -3,6 +3,8 @@ Organization-level community health files for cubrid-lab
 
 GitHub shows these files in a CUBRID Lab repository that has no file of its own. A repository's own file always wins, and the engineering rules here are not inherited (see [AGENTS.md](AGENTS.md)).
 
+Read the [Human–Agent Open Source vision](docs/HUMAN_AGENT_COLLABORATION.md) for the organization's approach to open collaboration. Project-specific adoption, technical rules and release decisions remain local.
+
 ## Template change history
 
 This repository has no releases, tags or changelog. The history of a template is its commit history; the pull request number at the end of a commit title leads to the discussion and its author.
