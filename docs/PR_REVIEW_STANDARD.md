@@ -57,6 +57,10 @@ stay in force.
   limitation under the existing review and merge policy. No new required
   check, bot setting, or exception to existing protections is introduced.
 
+## PR writing quality
+
+Keep the branch-coordination rule and the practical writing instructions in each participating repository's own `AGENTS.md` and `CONTRIBUTING.md`; a link alone is not sufficient because these files are not inherited. Keep the existing local title syntax, test and release policy. The central fallback PR template and any local template should prompt authors to explain the concrete before/after behavior, motivation, scope/non-goals, linked issue and dependencies, observed tests and limitations, and material agent involvement. Include only relevant sections; do not invent results, repeat boilerplate, or suggest that review and CI have occurred when they have not. Use closing keywords only for satisfied acceptance criteria. This is guidance, not a new mandatory CI gate.
+
 ## 1. Check automated review results (every PR)
 
 Before merging, look at what each automated reviewer reported on the
