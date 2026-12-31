@@ -24,6 +24,39 @@ checks, required reviewer counts, release gates and the
 [PR review outcomes](../AGENTS.md#pr-review-outcomes-common-decision-rules)
 (`APPROVE`, `REQUEST_CHANGES`, `COMMENT`) stay as each repository defines them.
 
+## Branch targeting and dependent pull requests
+
+Maintainer decision (2026-12-31): this branch-coordination rule applies to
+every CUBRID Lab repository, including the engine fork and infrastructure
+repositories, without extending the other review sections to repositories
+that have not adopted them. Local upstream, release, security and CI rules
+stay in force.
+
+- Before starting work, read the repository's actual default branch and
+  current instructions; check linked issues, assignments and open PRs for
+  overlap. Start a focused change from the latest intended integration branch.
+- Ready-for-review PRs target the actual default branch (for example, `main`
+  or the engine fork's `develop`), not another unmerged feature branch.
+  A maintainer-approved release, backport or other integration branch is a
+  legitimate exception: explain the target and verify that applicable CI and
+  reviews run for it. Never change the branch merely to bypass a review.
+- If a change depends on an unmerged PR, keep local work or mark the dependent
+  PR as draft and explicitly name the prerequisite. Do not request final
+  review, merge or treat its checks as final until the prerequisite is merged.
+  Rebuild or rebase onto the updated integration branch (after a squash merge,
+  check the actual diff rather than merely changing the base). Retain only
+  the intended change, review the new head and rerun applicable checks.
+- Split independently testable work and coordinate overlapping changes before
+  implementation. Do not overwrite an external contributor's branch or close
+  legitimate parallel work as a duplicate without a verified maintainer
+  disposition. Do not duplicate already merged work.
+- Before requesting review and again before merge, verify the actual base, head,
+  intended changed files, dependency disposition, final-head CI and automated
+  review result. A skipped, stale or rate-limited review is not evidence of
+  review. Request a fresh review when appropriate and record any remaining
+  limitation under the existing review and merge policy. No new required
+  check, bot setting, or exception to existing protections is introduced.
+
 ## 1. Check automated review results (every PR)
 
 Before merging, look at what each automated reviewer reported on the

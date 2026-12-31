@@ -59,6 +59,12 @@ For issues and PRs **in this repository**, use a descriptive type-only issue tit
 
 ### Pull Requests
 
+Before opening or requesting review of a PR, follow the shared
+[branch targeting and dependent PR rule](https://github.com/cubrid-lab/.github/blob/main/docs/PR_REVIEW_STANDARD.md#branch-targeting-and-dependent-pull-requests).
+Use the actual default branch unless a maintainer approves a documented
+integration-branch exception; keep dependent work as draft until its
+prerequisite is merged, then verify a focused diff and rerun final-head checks.
+
 1. **Fork** the repository and create a focused branch from its current default branch
 2. **Develop** your changes with clear, focused commits
 3. **Test** your changes (see repository-specific docs)

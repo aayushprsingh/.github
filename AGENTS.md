@@ -16,6 +16,12 @@ This section standardizes review **outcomes**, not branch protection, required r
 
 Every PR in this and the other participating CUBRID Lab repositories follows the [PR review standard](docs/PR_REVIEW_STANDARD.md): check the automated review results (CodeRabbit, Greptile and, where enabled, CodeQL) and reply to every review comment, including late ones, before merging; get an independent (agent or human) review for library code, public API, CI/publish workflows and release notes; the author does not approve their own PR. Each participating repository adopts it in its own `AGENTS.md` and `CONTRIBUTING.md`; other repository review rules apply in addition, and where one asks for less, the standard applies.
 
+Before opening or requesting review of a PR, follow the shared
+[branch targeting and dependent PR rule](https://github.com/cubrid-lab/.github/blob/main/docs/PR_REVIEW_STANDARD.md#branch-targeting-and-dependent-pull-requests).
+Use the actual default branch unless a maintainer approves a documented
+integration-branch exception; keep dependent work as draft until its
+prerequisite is merged, then verify a focused diff and rerun final-head checks.
+
 ## Purpose
 This repository owns CUBRID Lab's GitHub community-health defaults, organization profile, and their local maintenance. Its `AGENTS.md` is **not inherited by other repositories**. An individual repository's own contributor, engineering, CI, release and security instructions are authoritative for that repository.
 
