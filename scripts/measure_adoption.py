@@ -121,7 +121,7 @@ def pypi_release_count(package: str) -> int | None:
     try:
         with urllib.request.urlopen(f"https://pypi.org/pypi/{package}/json", timeout=TIMEOUT) as r:
             return len(json.load(r).get("releases", {}))
-    except (urllib.error.URLError, ValueError):
+    except (urllib.error.URLError, TimeoutError, ValueError):
         return None
 
 
@@ -154,6 +154,8 @@ class GitHub:
                 return resp.status, json.load(resp)
         except urllib.error.HTTPError as err:
             return err.code, None
+        except (urllib.error.URLError, TimeoutError, ValueError):
+            return 0, None
 
     def count_releases(self, full: str) -> int | None:
         """Count published (non-draft) releases; drafts are visible only with push access."""
@@ -333,7 +335,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         downloads = pypi_downloads(args.packages, start, end)
         latest = latest_pypi_date(args.packages, start)
-    except (urllib.error.URLError, ValueError, KeyError) as err:
+    except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as err:
         pypi_error = str(err)
     releases = {p: pypi_release_count(p) for p in args.packages}
 
