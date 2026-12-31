@@ -9,7 +9,7 @@ CUBRID Lab repositories:
 `cubrid-rs`, `drizzle-cubrid`, `gorm-cubrid`, `pycubrid`, `sea-orm-cubrid`,
 `showcase` and `sqlalchemy-cubrid`.
 
-It does not cover the `cubrid` fork or private repositories.
+The review requirements in sections 1–4 do not cover the `cubrid` fork or private repositories unless locally adopted. The [branch-coordination rule](#branch-targeting-and-dependent-pull-requests) below applies to all CUBRID Lab repositories, including those otherwise excluded from the review standard.
 
 This page is not inherited automatically. Each participating repository adopts
 the standard in its own `AGENTS.md` and `CONTRIBUTING.md`, with a short
