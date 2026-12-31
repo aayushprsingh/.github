@@ -57,6 +57,31 @@ stay in force.
   limitation under the existing review and merge policy. No new required
   check, bot setting, or exception to existing protections is introduced.
 
+### Checking the actual target
+
+Use the repository's **current** default branch. In the GitHub UI, compare
+the base selector with the repository default and inspect **Files changed**.
+With GitHub CLI and jq, run the following in Bash after setting `repo` to
+`OWNER/REPOSITORY` and `number` to the PR number. This read-only check returns
+nonzero for a draft, a different base or missing data. A different target
+needs a maintainer to confirm the exception and its applicable checks.
+
+```bash
+set -euo pipefail
+: "${repo:?set repo}" "${number:?set number}"
+default=$(gh repo view "$repo" --json defaultBranchRef --jq '.defaultBranchRef.name')
+gh pr view "$number" --repo "$repo" --json baseRefName,headRefOid,isDraft |
+  jq -e --arg target "$default" '
+    . as $pr | {baseRefName, headRefOid, isDraft, expected: $target},
+    (($target != "" and $target != "null") and
+     ($pr.baseRefName == $target) and ($pr.isDraft == false) and
+     ($pr.headRefOid | type == "string" and length > 0))'
+```
+
+Repeat after a base change or new commit. Check the named prerequisite,
+diff, CI and reviews against the displayed head separately. A matching
+target alone cannot detect unrelated commits after a squash merge.
+
 ## PR writing quality
 
 Keep the branch-coordination rule and the practical writing instructions in each participating repository's own `AGENTS.md` and `CONTRIBUTING.md`; a link alone is not sufficient because these files are not inherited. Keep the existing local title syntax, test and release policy. The central fallback PR template and any local template should prompt authors to explain the concrete before/after behavior, motivation, scope/non-goals, linked issue and dependencies, observed tests and limitations, and material agent involvement. Include only relevant sections; do not invent results, repeat boilerplate, or suggest that review and CI have occurred when they have not. Use closing keywords only for satisfied acceptance criteria. This is guidance, not a new mandatory CI gate.
