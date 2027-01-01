@@ -290,7 +290,7 @@ def render(
                 cells.append(f"{_fmt(v[0])} / {_fmt(v[1])}")
             else:
                 traffic_denied = traffic_denied or v in ("HTTP 401", "HTTP 403")
-                cells.append(f"unavailable ({v})")
+                cells.append("unavailable (no response)" if v == "HTTP 0" else f"unavailable ({v})")
         lines.append(
             f"| {repo} | {_fmt(s.get('stars'))} | {_fmt(s.get('forks'))} "
             f"| {_fmt(s.get('releases'))} | {_fmt(s.get('merged_prs'))} | {cells[0]} | {cells[1]} |"
